@@ -1,0 +1,269 @@
+{
+    "Comment":[" FilterSelects: Passthrough 256ns 384ns 512ns 640ns 768ns 896ns 1024ns ",
+               " Polarizations: H V HHVV ",
+               " Setting NumRxGates too long is allowed, it will be truncated. "],
+
+    "Schedules": [
+
+        {
+            "Name": "TriplePulse_2_3",
+            "Enabled": true,
+            "Comment": "256ns/512ns/512ns pulses, staggered PRT 2/3",
+            "Blocks": [
+                {
+                    "BlockId": 2301,
+                    "TxPulseWidth": 256e-9,
+                    "FilterSelect": "256ns",
+                    "NumRxGates": 2000,
+                    "NumPulses": 64,
+                    "PRT1": 101.376e-6,
+                    "PRT2": 0,
+                    "BlockPostTime": 0,
+                    "PolarizationMode": "V",
+                    "PhaseTableBegin": 0,
+                    "PhaseTableEnd": 0
+                },
+                {
+                    "BlockId": 2302,
+                    "TxPulseWidth": 512e-9,
+                    "FilterSelect": "512ns",
+                    "NumRxGates": 2000,
+                    "NumPulses": 42,
+                    "PRT1": 152.064e-6,
+                    "PRT2": 0,
+                    "BlockPostTime": 0,
+                    "PolarizationMode": "V",
+                    "PhaseTableBegin": 0,
+                    "PhaseTableEnd": 0
+                },
+                {
+                    "BlockId": 2303,
+                    "TxPulseWidth": 512e-9,
+                    "FilterSelect": "512ns",
+                    "NumRxGates": 2000,
+                    "NumPulses": 64,
+                    "PRT1": 101.376e-6,
+                    "PRT2": 0,
+                    "BlockPostTime": 0,
+                    "PolarizationMode": "V",
+                    "PhaseTableBegin": 0,
+                    "PhaseTableEnd": 0
+                }
+            ]
+        },
+
+        {
+            "Name": "TriplePulse_3_4",
+            "Enabled": true,
+            "Comment": "256ns/512ns/512ns pulses, staggered PRT 3/4",
+            "Blocks": [
+                {
+                    "BlockId": 3401,
+                    "TxPulseWidth": 256e-9,
+                    "FilterSelect": "256ns",
+                    "NumRxGates": 2000,
+                    "NumPulses": 64,
+                    "PRT1": 101.376e-6,
+                    "PRT2": 0,
+                    "BlockPostTime": 0,
+                    "PolarizationMode": "V",
+                    "PhaseTableBegin": 0,
+                    "PhaseTableEnd": 0
+                },
+                {
+                    "BlockId": 3402,
+                    "TxPulseWidth": 512e-9,
+                    "FilterSelect": "512ns",
+                    "NumRxGates": 2000,
+                    "NumPulses": 48,
+                    "PRT1": 135.168e-6,
+                    "PRT2": 0,
+                    "BlockPostTime": 0,
+                    "PolarizationMode": "V",
+                    "PhaseTableBegin": 0,
+                    "PhaseTableEnd": 0
+                },
+                {
+                    "BlockId": 3403,
+                    "TxPulseWidth": 512e-9,
+                    "FilterSelect": "512ns",
+                    "NumRxGates": 2000,
+                    "NumPulses": 64,
+                    "PRT1": 101.376e-6,
+                    "PRT2": 0,
+                    "BlockPostTime": 0,
+                    "PolarizationMode": "V",
+                    "PhaseTableBegin": 0,
+                    "PhaseTableEnd": 0
+                }
+            ]
+        },
+
+        {
+            "Name": "TriplePulse_4_5",
+            "Enabled": true,
+            "Comment": "256ns/512ns/512ns pulses, staggered PRT 4/5",
+            "Blocks": [
+                {
+                    "BlockId": 4501,
+                    "TxPulseWidth": 256e-9,
+                    "FilterSelect": "256ns",
+                    "NumRxGates": 2000,
+                    "NumPulses": 64,
+                    "PRT1": 101.376e-6,
+                    "PRT2": 0,
+                    "BlockPostTime": 0,
+                    "PolarizationMode": "V",
+                    "PhaseTableBegin": 0,
+                    "PhaseTableEnd": 0
+                },
+                {
+                    "BlockId": 4502,
+                    "TxPulseWidth": 512e-9,
+                    "FilterSelect": "512ns",
+                    "NumRxGates": 2000,
+                    "NumPulses": 52,
+                    "PRT1": 126.720e-6,
+                    "PRT2": 0,
+                    "BlockPostTime": 0,
+                    "PolarizationMode": "V",
+                    "PhaseTableBegin": 0,
+                    "PhaseTableEnd": 0
+                },
+                {
+                    "BlockId": 4503,
+                    "TxPulseWidth": 512e-9,
+                    "FilterSelect": "512ns",
+                    "NumRxGates": 2000,
+                    "NumPulses": 64,
+                    "PRT1": 101.376e-6,
+                    "PRT2": 0,
+                    "BlockPostTime": 0,
+                    "PolarizationMode": "V",
+                    "PhaseTableBegin": 0,
+                    "PhaseTableEnd": 0
+                }
+            ]
+        },
+
+        {
+            "Name": "DualPulse_2_3",
+            "Enabled": true,
+            "Comment": "256ns/512ns pulses",
+            "Blocks": [
+                {
+                    "BlockId": 6010,
+                    "TxPulseWidth": 256e-9,
+                    "FilterSelect": "256ns",
+                    "NumRxGates": 2000,
+                    "NumPulses": 100,
+                    "PRT1": 101.376e-6,
+                    "PRT2": 0,
+                    "BlockPostTime": 0,
+                    "PolarizationMode": "V",
+                    "PhaseTableBegin": 0,
+                    "PhaseTableEnd": 0
+                },
+                {
+                    "BlockId": 6020,
+                    "TxPulseWidth": 512e-9,
+                    "FilterSelect": "512ns",
+                    "NumRxGates": 2000,
+                    "NumPulses": 66,
+                    "PRT1": 152.064e-6,
+                    "PRT2": 0,
+                    "BlockPostTime": 0,
+                    "PolarizationMode": "V",
+                    "PhaseTableBegin": 0,
+                    "PhaseTableEnd": 0
+                }
+            ]
+        },
+
+        {
+            "Name": "Short_Pulse_Fixed",
+            "Enabled": true,
+            "Comment": "Short pulse 256 us",
+            "Blocks": [
+                {
+                    "BlockId": 1010,
+                    "TxPulseWidth": 256e-9,
+                    "FilterSelect": "256ns",
+                    "NumRxGates": 2000,
+                    "NumPulses": 100,
+                    "PRT1": 101.376e-6,
+                    "PRT2": 0,
+                    "BlockPostTime": 0,
+                    "PolarizationMode": "V",
+                    "PhaseTableBegin": 0,
+                    "PhaseTableEnd": 0
+                }
+            ]
+        },
+        
+        {
+            "Name": "Long_Pulse_Fixed",
+            "Enabled": true,
+            "Comment": "Long pulse 512 us",
+            "Blocks": [
+                {
+                    "BlockId": 1020,
+                    "TxPulseWidth": 512e-9,
+                    "FilterSelect": "512ns",
+                    "NumRxGates": 2000,
+                    "NumPulses": 66,
+                    "PRT1": 152.064e-6,
+                    "PRT2": 0,
+                    "BlockPostTime": 0,
+                    "PolarizationMode": "V",
+                    "PhaseTableBegin": 0,
+                    "PhaseTableEnd": 0
+                }
+            ]
+        },
+        
+        {
+            "Name": "Short_Pulse_Cal",
+            "Enabled": true,
+            "Comment": "Calibrate 256 us",
+            "Blocks": [
+                {
+                    "BlockId": 7010,
+                    "NumRxGates": 800,
+                    "NumPulses": 100,
+                    "PRT1": 101.376e-6,
+                    "PRT2": 0,
+                    "BlockPostTime": 0,
+                    "PhaseTableBegin": 0,
+                    "PhaseTableEnd": 0,
+                    "TxPulseWidth": 256e-9,
+                    "FilterSelect": "256ns",
+                    "PolarizationMode": "V"
+                }
+            ]
+        },
+        
+        {
+            "Name": "Long_Pulse_Cal",
+            "Enabled": true,
+            "Comment": "Calibrate 512 us",
+            "Blocks": [
+                {
+                    "BlockId": 7020,
+                    "NumRxGates": 800,
+                    "NumPulses": 100,
+                    "PRT1": 163.840e-6,
+                    "PRT2": 0,
+                    "BlockPostTime": 0,
+                    "PhaseTableBegin": 0,
+                    "PhaseTableEnd": 0,
+                    "TxPulseWidth": 512e-9,
+                    "FilterSelect": "512ns",
+                    "PolarizationMode": "V"
+                }
+            ]
+        }
+        
+    ]
+
+}

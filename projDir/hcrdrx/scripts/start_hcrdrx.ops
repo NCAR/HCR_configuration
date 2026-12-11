@@ -1,11 +1,17 @@
 #! /bin/csh
 
-# Run from the source directory
+# Run from the source directory (other default files, e.g. defaultCal.xml
+# and the filter/phase code .csv files, are found relative to it)
 cd /home/hcr/git/HCR_instrument/src/hcrdrx
+
+# Config file and mode definitions come from projDir. Note that
+# --mode_definition_file on the command line takes precedence over any
+# mode_definition_file setting in the config file.
+set params = $PROJ_DIR/hcrdrx/params
 
 # check if already running
 
-set cmd = "./hcrdrx --instance ops hcrdrx.ops"
+set cmd = "./hcrdrx --instance ops --mode_definition_file $params/modes.json $params/hcrdrx.ops"
 running "$cmd"
 if ($status == 0) then
     exit 0
