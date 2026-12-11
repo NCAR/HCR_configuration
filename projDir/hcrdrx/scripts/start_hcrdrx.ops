@@ -11,5 +11,22 @@ if ($status == 0) then
     exit 0
 endif
 
+# Remove POSIX message queues left behind by Pentek Navigator BSP processes
+# that exited uncleanly (crash, KILL). Each is named penteknav_<pid>_..., and
+# leftovers use up the per-user mqueue limit (ulimit -q), which makes the
+# next start fail with NAV_STAT_DMA_THREAD_CREATION_FAIL. Queues belonging to
+# a still-running process are left alone.
+set nonomatch
+foreach q (/dev/mqueue/penteknav_*)
+    if (! -e "$q") continue
+    set qpid = `echo "$q:t" | cut -d_ -f2`
+    ps -p "$qpid" >& /dev/null
+    if ($status != 0) then
+        echo "Removing stale Pentek message queue $q (pid $qpid is gone)"
+        rm -f "$q"
+    endif
+end
+unset nonomatch
+
 # start hcrdrx
 $cmd |& LogFilter -d $ERRORS_LOG_DIR -noLineStamp -p hcrdrx -i ops &
